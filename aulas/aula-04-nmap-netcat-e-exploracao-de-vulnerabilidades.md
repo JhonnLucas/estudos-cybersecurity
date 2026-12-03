@@ -1,9 +1,9 @@
 
 # Aula 4 – Do Scan à Invasão: Dominando Nmap, Netcat e Exploits
 
-**Curso:** Solyd – Introdução ao Hacking e Pentest 3.0  
-**Módulo:** Introdução ao Hacking
-**Data:** 03/12/2026
+- **Curso:** Solyd - Introdução ao Hacking e Pentest 3.0
+- **Módulo:** Introdução ao Hacking
+- **Data:** 03/12/2026
 
 ## 1. Objetivos da aula
 
