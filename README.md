@@ -10,7 +10,8 @@ Repositório dedicado a documentar minha evolução, anotações técnicas, labo
 Abaixo está o acompanhamento dos cursos e certificações que estou realizando:
 
 - [X] **Introduction to Cybersecurity** – Cisco Networking Academy
-- [X] **Introdução ao Hacking e Pentest** – Solyd Offensive Security 
+- [X] **Introdução ao Hacking e Pentest 3.0** – Solyd Offensive Security
+- [ ] **BootCamp AWS Cibersegurança - DIO**
 - [ ] **Certificado Profissional de Segurança Cibernética** – Google / Coursera *(Em Breve)*
 
 ## 📂 Estrutura do Repositório
